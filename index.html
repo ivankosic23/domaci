@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amber Folio Dark Photography Portfolio by TemplateMo</title>
+    <link rel="stylesheet" href="templatemo-amber-folio.css">
+<!--
+
+
+-->
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <nav>
+            <a href="#home" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 20C16.4 20 20 16.4 20 12C20 7.6 16.4 4 12 4C7.6 4 4 7.6 4 12C4 16.4 7.6 20 12 20M12 2C18.5 2 22 6.5 22 12C22 17.5 17.5 22 12 22C6.5 22 2 17.5 2 12C2 6.5 6.5 2 12 2M14.3 16.2L12 10L9.7 16.2L7 11.3L11.3 7L16.2 9.7L14.3 16.2M8.8 17L12 8L15.2 17L20 12L15.2 7L12 15L8.8 7L4 12L8.8 17Z"/>
+                </svg>
+                Maestro Cocktails
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">O meni</a></li>
+                <li><a href="#services">Usluge</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-shapes">
+            <div class="floating-accent accent-1"></div>
+            <div class="floating-accent accent-2"></div>
+            <div class="floating-accent accent-3"></div>
+        </div>
+        <div class="hero-content reveal">
+            <h1 class="hero-title">Ivan Kosić</h1>
+            <p class="hero-subtitle">Personalni sajt</p>
+            <a href="#portfolio" class="cta-button">Pogledajte</a>
+        </div>
+    </section>
+
+    <!-- Portfolio Section with Coverflow -->
+    <section class="portfolio-section" id="portfolio">
+        <div class="section-header reveal">
+            <h2 class="section-title">Posao</h2>
+            <p class="section-subtitle">Moj posao je rad kao barista i koktel majstor – pripremam vrhunske kafe i koktele, vodim računa o kvalitetu,
+                 ukusu i prezentaciji, radim brzo i precizno i pružam visok nivo usluge uz profesionalan odnos prema gostima.</p>
+        </div>
+
+        <div class="coverflow-wrapper">
+            <div class="coverflow-container" id="coverflowContainer">
+                <!-- Portrait Photography -->
+                <div class="coverflow-item" data-index="0">
+                    <img src="images/late1.jfif" alt="Portrait Photography" class="portfolio-image">
+                </div>
+
+                <!-- Landscape Photography -->
+                <div class="coverflow-item" data-index="1">
+                    <img src="images/koktel5.jpg" alt="Landscape Photography" class="portfolio-image">
+                </div>
+
+                <!-- Street Photography -->
+                <div class="coverflow-item" data-index="2">
+                    <img src="images/late2.jpg" alt="Street Photography" class="portfolio-image">
+                </div>
+
+                <!-- Architecture Photography -->
+                <div class="coverflow-item" data-index="3">
+                    <img src="images/koktel6.jpg" alt="Architecture Photography" class="portfolio-image">
+                </div>
+
+                <!-- Fashion Photography -->
+                <div class="coverflow-item" data-index="4">
+                    <img src="images/late3.jpeg" alt="Fashion Photography" class="portfolio-image">
+                </div>
+
+                <!-- Wildlife Photography -->
+                <div class="coverflow-item" data-index="5">
+                    <img src="images/koktel7.jpg" alt="Wildlife Photography" class="portfolio-image">
+                </div>
+
+                <!-- Black & White Photography -->
+                <div class="coverflow-item" data-index="6">
+                    <img src="images/late4.jpg" alt="Black and White Photography" class="portfolio-image">
+                </div>
+
+                <!-- Event Photography -->
+                <div class="coverflow-item" data-index="7">
+                    <img src="images/koktel8.jfif" alt="Event Photography" class="portfolio-image">
+                </div>
+
+                <!-- Abstract Photography -->
+                <div class="coverflow-item" data-index="8">
+                    <img src="images/late9.jpg" alt="Abstract Photography" class="portfolio-image">
+                </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="coverflow-controls">
+                <button class="control-btn" id="prevBtn">‹</button>
+                <button class="control-btn" id="playPauseBtn">▶</button>
+                <button class="control-btn" id="nextBtn">›</button>
+            </div>
+
+            <!-- Indicators -->
+            <div class="indicators" id="indicators">
+                <div class="indicator active" data-index="0"></div>
+                <div class="indicator" data-index="1"></div>
+                <div class="indicator" data-index="2"></div>
+                <div class="indicator" data-index="3"></div>
+                <div class="indicator" data-index="4"></div>
+                <div class="indicator" data-index="5"></div>
+                <div class="indicator" data-index="6"></div>
+                <div class="indicator" data-index="7"></div>
+                <div class="indicator" data-index="8"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-container reveal">
+            <div class="about-image">
+                <img src="images/ja.jpg" alt="Photographer">
+            </div>
+            <div class="about-content">
+                <h2>O meni</h2>
+                <p>Zovem se Ivan Kosić, rođen sam 2005. godine i dolazim iz Valjeva. Završio sam Treću osnovnu školu i Tehničku školu u Valjevu na smeru elektrotehničar informacionih tehnologija, a trenutno sam student Visoke poslovne škole (VIPOS) na smeru informacioni sistemi i računarska grafika. Pored školovanja, imam godinu dana iskustva u ugostiteljstvu kao konobar u Avanturi, gde sam razvio veštine rada sa ljudima, timskog rada i profesionalne komunikacije sa klijentima, dok sam prethodno iskustvo stekao radeći u Kofesku, gde sam izgradio osnovu odgovornog i profesionalnog pristupa poslu.</p>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="services-container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Services Offered</h2>
+                <p class="section-subtitle">Professional photography services tailored to capture your vision</p>
+            </div>
+
+            <div class="services-grid reveal">
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 6.5C12 5.67 11.33 5 10.5 5S9 5.67 9 6.5 9.67 8 10.5 8 12 7.33 12 6.5M13.5 5C12.67 5 12 5.67 12 6.5S12.67 8 13.5 8 15 7.33 15 6.5 14.33 5 13.5 5M12 21.35L5.35 14.7C3.58 12.93 2.61 10.54 2.61 8.04C2.61 3.74 6.05 0.25 10.36 0.21C14.72 0.17 18.29 3.69 18.29 8C18.29 10.53 17.34 12.88 15.58 14.65L12 21.35Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Wedding Photography</h3>
+                    <p class="service-description">Kompletno pokrivanje venčanja od pripreme do proslave. Uključuje vereničko fotografisanje, dva fotografa i dizajn premium foto-albuma.</p>
+                    <div class="service-price">Cena počinje od 80 $</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 6.5C12 5.67 11.33 5 10.5 5S9 5.67 9 6.5 9.67 8 10.5 8 12 7.33 12 6.5M13.5 5C12.67 5 12 5.67 12 6.5S12.67 8 13.5 8 15 7.33 15 6.5 14.33 5 13.5 5M12 21.35L5.35 14.7C3.58 12.93 2.61 10.54 2.61 8.04C2.61 3.74 6.05 0.25 10.36 0.21C14.72 0.17 18.29 3.69 18.29 8C18.29 10.53 17.34 12.88 15.58 14.65L12 21.35Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Sluzenje koktela</h3>
+                    <p class="service-description">Iznajmljivanje koktel majstora za profesionalnu pripremu i posluživanje koktela na svim vrstama događaja.</p>
+                    <div class="service-price">Cena počinje od 120 $</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 6.5C12 5.67 11.33 5 10.5 5S9 5.67 9 6.5 9.67 8 10.5 8 12 7.33 12 6.5M13.5 5C12.67 5 12 5.67 12 6.5S12.67 8 13.5 8 15 7.33 15 6.5 14.33 5 13.5 5M12 21.35L5.35 14.7C3.58 12.93 2.61 10.54 2.61 8.04C2.61 3.74 6.05 0.25 10.36 0.21C14.72 0.17 18.29 3.69 18.29 8C18.29 10.53 17.34 12.88 15.58 14.65L12 21.35Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Pravljenje kafe</h3>
+                    <p class="service-description">Barista za iznajmljivanje pruža profesionalnu pripremu i posluživanje kafe, uz vrhunski kvalitet i iskustvo prilagođeno svim vrstama događaja.</p>
+                    <div class="service-price">Cena počinje od 20 $</div>
+                </div>
+                
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Kontakt</h2>
+            </div>
+
+            <div class="contact-info reveal">
+                <a href="mailto:hello@capture.com" class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/>
+                        </svg>
+                    </div>
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">ivan.kosic.25@vipos.edu.rs</div>
+                </a>
+
+                <a href="tel:+1234567890" class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z"/>
+                        </svg>
+                    </div>
+                    <div class="contact-label">Phone</div>
+                    <div class="contact-value">+1 (234) 567-890</div>
+                </a>
+
+                <a href="https://maps.google.com/?q=New+York+USA" target="_blank" rel="noopener" class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22S19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9S10.62 6.5 12 6.5S14.5 7.62 14.5 9S13.38 11.5 12 11.5Z"/>
+                        </svg>
+                    </div>
+                    <div class="contact-label">Studio</div>
+                    <div class="contact-value">Valjevo</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 19.4 19.4 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2M7.6 4C5.61 4 4 5.61 4 7.6V16.4C4 18.39 5.61 20 7.6 20H16.4C18.39 20 20 18.39 20 16.4V7.6C20 5.61 18.39 4 16.4 4H7.6M17.25 5.5C17.94 5.5 18.5 6.06 18.5 6.75S17.94 8 17.25 8S16 7.44 16 6.75S16.56 5.5 17.25 5.5M12 7C14.76 7 17 9.24 17 12S14.76 17 12 17S7 14.76 7 12S9.24 7 12 7M12 9C10.34 9 9 10.34 9 12S10.34 15 12 15S15 13.66 15 12S13.66 9 12 9Z"/>
+                    </svg>
+                </a>
+                <a href="https://facebook.com/templatemo" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96C18.34 21.21 22 17.06 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/>
+                    </svg>
+                </a>
+            </div>
+            <p class="footer-text">
+                © 2026 Ivan Kosic. All rights reserved.<br>
+            </p>
+        </div>
+    </footer>
+    <script src="templatemo-amber-script.js"></script>
+</body>
+</html>
